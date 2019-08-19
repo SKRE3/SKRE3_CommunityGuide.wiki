@@ -16,7 +16,8 @@ The E3 Mini has on-bord Trinamic 2209 Stepper driver, while the E3 DIP has socke
 E3 DIP / E3 Mini CPU: stm32f103rct6
 https://www.st.com/resource/en/datasheet/cd00191185.pdf
 
-### Compiling Firmware from the Marlin Sources
+### Compiling Firmware from the Marlin Sources  
+copied with permission from Matheus Marques' [Blog](https://matheusmbar.com/3d%20printer/2019/08/18/SKR_E3_DIP_firmware.html)
 
 The main tip is completely ignoring the Firmware folder from BIGTREETECH-SKR-E3-DIP-V1.0 GitHub repository. The only useful info there is the hardware related PDFs and images.
 
