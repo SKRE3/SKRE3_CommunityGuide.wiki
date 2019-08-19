@@ -56,43 +56,43 @@ This is the file that holds configurations about the printer, the controller PCB
 
 Comment these lines (add // to line beginning:
 
-`// Ultimaker`
-  `//#define DEFAULT_Kp 22.2`
-  `//#define DEFAULT_Ki 1.08`
-  `//#define DEFAULT_Kd 114`
+`// Ultimaker`  
+  `//#define DEFAULT_Kp 22.2`  
+  `//#define DEFAULT_Ki 1.08`  
+  `//#define DEFAULT_Kd 114`  
 
 
 Add these lines (right next the the other ones is recommended):
 
-`  // Creality Ender-3`
-  `#define DEFAULT_Kp 21.73`
-  `#define DEFAULT_Ki 1.54`
-  `#define DEFAULT_Kd 76.55`
+`  // Creality Ender-3`  
+  `#define DEFAULT_Kp 21.73`  
+  `#define DEFAULT_Ki 1.54`  
+  `#define DEFAULT_Kd 76.55`  
 
 The DRIVER_TYPE defines are commented by default. Just uncomment the lines for: X, Y, Z and E0 and set its values to the driver you are using. In my case TMC2208s:
 
-`#define X_DRIVER_TYPE  TMC2208`
-`#define Y_DRIVER_TYPE  TMC2208`
-`#define Z_DRIVER_TYPE  TMC2208`
-`#define E0_DRIVER_TYPE TMC2208`
+`#define X_DRIVER_TYPE  TMC2208`  
+`#define Y_DRIVER_TYPE  TMC2208`  
+`#define Z_DRIVER_TYPE  TMC2208`  
+`#define E0_DRIVER_TYPE TMC2208`  
 
 This is the end of the required changes in this file to put the board to work. I’ve made some additional personal changes to add the PID tune to the LCD menu and set preheat parameters for PLA and ABS:
 
-`#define PID_EDIT_MENU`
-`#define PID_AUTOTUNE_MENU`
-`#define PREHEAT_1_TEMP_HOTEND 205`
-`#define PREHEAT_1_TEMP_BED     60`
-`#define PREHEAT_1_FAN_SPEED   255 // Value from 0 to 255`
-`#define PREHEAT_2_FAN_SPEED   255 // Value from 0 to 255`
+`#define PID_EDIT_MENU`  
+`#define PID_AUTOTUNE_MENU`  
+`#define PREHEAT_1_TEMP_HOTEND 205`  
+`#define PREHEAT_1_TEMP_BED     60`  
+`#define PREHEAT_1_FAN_SPEED   255 // Value from 0 to 255`  
+`#define PREHEAT_2_FAN_SPEED   255 // Value from 0 to 255`  
 
 Mesh bed leveling is the best feature I’ve find to hel in first layer adhesion. My printer bed has a pronounced unleveling in its center and this technique can compensate that without requiring any additional sensor. These changes are required in this file to make it work:
 
-`#define PROBE_MANUALLY`
-`#define MESH_BED_LEVELING`
-`#define RESTORE_LEVELING_AFTER_G28`
-`#define MESH_INSET 35`
-`#define EEPROM_SETTINGS`
-`#define EEPROM_AUTO_INIT`
+`#define PROBE_MANUALLY`  
+`#define MESH_BED_LEVELING`  
+`#define RESTORE_LEVELING_AFTER_G28`  
+`#define MESH_INSET 35`  
+`#define EEPROM_SETTINGS`    
+`#define EEPROM_AUTO_INIT`  
 
 **Marlin/Configuration_adv.h**
 
@@ -102,13 +102,13 @@ There is only one change in this file that I’d list as required if using Trina
 
 I have some personal changes listed below that I recommend analysing if they make sense to you or not. They are basically uncomment lines:
 
-`#define QUICK_HOME`
+`#define QUICK_HOME`  
 
-`#define LCD_INFO_MENU`
-`#define STATUS_MESSAGE_SCROLLING`
-`#define SCROLL_LONG_FILENAMES`
-`#define BABYSTEPPING`
-`#define DOUBLECLICK_FOR_Z_BABYSTEPPING`
+`#define LCD_INFO_MENU`  
+`#define STATUS_MESSAGE_SCROLLING`  
+`#define SCROLL_LONG_FILENAMES`  
+`#define BABYSTEPPING`  
+`#define DOUBLECLICK_FOR_Z_BABYSTEPPING`  
 
 Building the firmware
 Save all the changed files and build the firmware (click in the  :heavy_check_mark: at the bottom left). Check the TERMINAL log for any errors (red lines). There will be many warning (yellow lines) but just ignore them. The crucial part is making sure that this line is shown:
