@@ -31,26 +31,27 @@ This file defines what will be compiled and how it will be done by PlatformIO. T
 `default_envs = BIGTREE_SKR_MINI`
 
 **Marlin/Configuration.h**
+
 This is the file that holds configurations about the printer, the controller PCB and most of Marlin features. There are a lot of changes so I will only indicate the parameters that I’ve set. Look for them in the file and replace with what I list here.
 
-`#define SERIAL_PORT -1`
-`#define SERIAL_PORT_2 2`
-`#define MOTHERBOARD BOARD_BIGTREE_SKR_E3_DIP`
-`#define CUSTOM_MACHINE_NAME "Ender-3"`
-`#define DEFAULT_NOMINAL_FILAMENT_DIA 1.75`
-`#define TEMP_SENSOR_BED 1`
-`#define BED_MAXTEMP 125`
-`#define DEFAULT_AXIS_STEPS_PER_UNIT   { 80, 80, 400, 93 }`
-`#define DEFAULT_MAX_FEEDRATE          { 500, 500, 5, 50 }`
-`#define INVERT_Y_DIR false`
-`#define INVERT_Z_DIR true`
-`#define X_BED_SIZE 235`
-`#define Y_BED_SIZE 235`
-`#define Z_MAX_POS 250`
-`#define HOMING_FEEDRATE_XY (40*60)`
-`#define DISPLAY_CHARSET_HD44780 WESTERN`
-`#define SDSUPPORT`
-`#define CR10_STOCKDISPLAY`
+> #define SERIAL_PORT -1
+> #define SERIAL_PORT_2 2
+> #define MOTHERBOARD BOARD_BIGTREE_SKR_E3_DIP
+> #define CUSTOM_MACHINE_NAME "Ender-3"
+> #define DEFAULT_NOMINAL_FILAMENT_DIA 1.75
+> #define TEMP_SENSOR_BED 1
+> #define BED_MAXTEMP 125
+> #define DEFAULT_AXIS_STEPS_PER_UNIT   { 80, 80, 400, 93 }
+> #define DEFAULT_MAX_FEEDRATE          { 500, 500, 5, 50 }
+> #define INVERT_Y_DIR false
+> #define INVERT_Z_DIR true
+> #define X_BED_SIZE 235
+> #define Y_BED_SIZE 235
+> #define Z_MAX_POS 250
+> #define HOMING_FEEDRATE_XY (40*60)
+> #define DISPLAY_CHARSET_HD44780 WESTERN
+> #define SDSUPPORT
+> #define CR10_STOCKDISPLAY
 
 
 Comment these lines (add // to line beginning:
