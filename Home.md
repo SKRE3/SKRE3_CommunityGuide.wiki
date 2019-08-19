@@ -4,19 +4,19 @@ In this Wiki we will try to gather the Infos necessary to install the Bigtreetec
 # What is the SKR E3 Mini & DIP?
 The E3 DIP / Mini is a 3D Printer motherboard, developed by Shenzen based company BIQU / Bigtreetech. It is specifically designed for users of the Creality Ender-3 printer and supposed to be a "drop-in" replacement for the stock motherboard.
 
-### What is the difference between the E3 Mini & DIP?
+# What is the difference between the E3 Mini & DIP?
 The E3 Mini has on-bord Trinamic 2209 Stepper driver, while the E3 DIP has socketed stepper drivers which can be upgraded / replaced.
 
-### Known Issues
+# Known Issues
 * Temperature sensing fails if USB connected on Startup
 * Problems with BL-Touch
 * On the E3 DIP one of the mounting holes is too close to SMD components and might cause a short if not using a vinyl washer or leaving out this screw
 
-### Tech Specs
+# Tech Specs
 E3 DIP / E3 Mini CPU: stm32f103rct6
 https://www.st.com/resource/en/datasheet/cd00191185.pdf
 
-### Compiling Firmware from the Marlin Sources  
+# Compiling Firmware from the Marlin Sources  
 copied with permission from Matheus Marques' [Blog](https://matheusmbar.com/3d%20printer/2019/08/18/SKR_E3_DIP_firmware.html)
 
 The main tip is completely ignoring the Firmware folder from BIGTREETECH-SKR-E3-DIP-V1.0 GitHub repository. The only useful info there is the hardware related PDFs and images.
