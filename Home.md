@@ -11,3 +11,7 @@ The E3 Mini has on-bord Trinamic 2209 Stepper driver, while the E3 DIP has socke
 * Temperature sensing fails if USB connected on Startup
 * Problems with BL-Touch
 * On the E3 DIP one of the mounting holes is too close to SMD components and might cause a short if not using a vinyl washer or leaving out this screw
+
+### Tech Specs
+E3 DIP / E3 Mini CPU: stm32f103rct6
+https://www.st.com/resource/en/datasheet/cd00191185.pdf
