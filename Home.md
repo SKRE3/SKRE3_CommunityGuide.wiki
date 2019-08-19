@@ -1,7 +1,7 @@
 Welcome to the SKRE3_Community Guide wiki!
 In this Wiki we will try to gather the Infos necessary to install the Bigtreetech SKR E3 (DIP and Mini) Motherboard on your Ender 3.
 
-### What is the SKR E3 Mini & DIP?
+# What is the SKR E3 Mini & DIP?
 The E3 DIP / Mini is a 3D Printer motherboard, developed by Shenzen based company BIQU / Bigtreetech. It is specifically designed for users of the Creality Ender-3 printer and supposed to be a "drop-in" replacement for the stock motherboard.
 
 ### What is the difference between the E3 Mini & DIP?
